@@ -4,7 +4,7 @@ Ein Stealth-Spiel mit zwei Rollen: **Viper** schleicht im Feld, **Shadow** hackt
 
 ![Die belebte Lobby](bilder/lobby-gaeste.jpg)
 
-> **Früher Prototyp.** Vieles fehlt oder ist nur angedeutet, es kann Fehler, Abstürze und Platzhalter geben.
+> **Früher Prototyp.** Diese Testversion enthält die erste Mission im Firmengebäude. Vieles fehlt oder ist nur angedeutet, es kann Fehler, Abstürze und Platzhalter geben.
 
 ## Worum es geht
 
@@ -13,9 +13,9 @@ Viper und Shadow kennen sich nur durch den Auftrag und trauen einander nicht gan
 - **Allein:** Du wechselst mit `Tab` zwischen beiden Rollen.
 - **Zu zweit (Koop):** Wer hostet, spielt Viper, die zweite Person Krait. Beitreten geht mit einem sechsstelligen Code.
 
-| Sichtkegel der Wächter | Shadows Terminal | Der Marktplatz |
-|---|---|---|
-| ![Sichtkegel](bilder/sichtkegel.jpg) | ![Terminal](bilder/terminal.jpg) | ![Marktplatz](bilder/markt-eingang.jpg) |
+| Sichtkegel der Wächter | Shadows Terminal |
+|---|---|
+| ![Sichtkegel](bilder/sichtkegel.jpg) | ![Terminal](bilder/terminal.jpg) |
 
 ## Herunterladen
 
@@ -63,13 +63,13 @@ Das Spiel lädt neue Versionen beim Start selbst, meist nur wenige MB. Danach ei
 
 ## Mehr
 
-Videos, weitere Bilder und der aktuelle Stand: <https://project-unknown.media-matrix.de>
+Videos, weitere Bilder und der Stand der Entwicklung: <https://project-unknown.media-matrix.de>
 
 Rückmeldungen und Fehlerberichte gern unter [Issues](../../issues).
 
 ## English
 
-A stealth game with two roles: **Viper** sneaks through the field, **Shadow** hacks from the terminal. Play solo (switch with `Tab`) or in two-player co-op. Early prototype. Download the ZIP for Windows or Linux from [Releases](../../releases/latest); the game is available in German and English and updates itself. The files are not code-signed; verify them with the SHA-256 checksums listed above.
+A stealth game with two roles: **Viper** sneaks through the field, **Shadow** hacks from the terminal. Play solo (switch with `Tab`) or in two-player co-op. Early prototype; this test version contains the first mission. Download the ZIP for Windows or Linux from [Releases](../../releases/latest); the game is available in German and English and updates itself. The files are not code-signed; verify them with the SHA-256 checksums listed above.
 
 ## Rechtliches
 
