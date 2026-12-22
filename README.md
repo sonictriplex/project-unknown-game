@@ -24,7 +24,7 @@ Die Dateien liegen unter **[Releases](../../releases/latest)**, je etwa 1 GB.
 **Windows** (64 Bit, Grafikkarte mit Vulkan)
 1. `ProjectUnknown-Windows.zip` entpacken. Beide Dateien müssen im selben Ordner bleiben.
 2. `project-unknown.exe` starten.
-3. Die Datei ist nicht signiert. Warnt Windows: „Weitere Informationen“, dann „Trotzdem ausführen“.
+3. Die Datei ist nicht signiert. Warnt Windows: erst die [Prüfsumme vergleichen](#download-prüfen-sha-256), dann „Weitere Informationen“ und „Trotzdem ausführen“.
 
 **Linux** (64 Bit, Grafikkarte mit Vulkan)
 1. `ProjectUnknown-Linux.zip` entpacken.
@@ -32,6 +32,30 @@ Die Dateien liegen unter **[Releases](../../releases/latest)**, je etwa 1 GB.
 3. Optional: `sh setup-linux.sh` legt einen Eintrag im Anwendungsmenü an.
 
 Eine Version für macOS gibt es nicht.
+
+## Download prüfen (SHA-256)
+
+Das Spiel ist nicht mit einem kostenpflichtigen Zertifikat signiert, deshalb warnt Windows beim ersten Start. Mit der Prüfsumme kannst du feststellen, dass deine Datei unverändert die von hier ist.
+
+| Datei | SHA-256 |
+|---|---|
+| `ProjectUnknown-Windows.zip` | `c5299fa6666f51c21e61ae386f914ed38af98f3ecc381ff3a5ab462a4512fa8b` |
+| `ProjectUnknown-Linux.zip` | `b74025e5dfb27e9fd1f3de64f68bffcefe3d58b1a29c4d5d850d0a3544a787ed` |
+| `project-unknown.exe` (entpackt) | `a55e2318fe689351d6f1f830cf68d5e44ade8ce4e4a4527b8ec88ce8520b00b2` |
+
+**Windows** (PowerShell, im Download-Ordner):
+
+```powershell
+Get-FileHash .\ProjectUnknown-Windows.zip -Algorithm SHA256
+```
+
+**Linux:**
+
+```sh
+sha256sum ProjectUnknown-Linux.zip
+```
+
+Die ausgegebene Zeichenfolge muss mit der in der Tabelle übereinstimmen (Groß- und Kleinschreibung egal). Stimmt sie nicht, starte die Datei nicht und lade sie neu.
 
 ## Updates
 
@@ -45,7 +69,7 @@ Rückmeldungen und Fehlerberichte gern unter [Issues](../../issues).
 
 ## English
 
-A stealth game with two roles: **Viper** sneaks through the field, **Shadow** hacks from the terminal. Play solo (switch with `Tab`) or in two-player co-op. Early prototype. Download the ZIP for Windows or Linux from [Releases](../../releases/latest); the game is available in German and English and updates itself.
+A stealth game with two roles: **Viper** sneaks through the field, **Shadow** hacks from the terminal. Play solo (switch with `Tab`) or in two-player co-op. Early prototype. Download the ZIP for Windows or Linux from [Releases](../../releases/latest); the game is available in German and English and updates itself. The files are not code-signed; verify them with the SHA-256 checksums listed above.
 
 ## Rechtliches
 
